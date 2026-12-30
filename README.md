@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hi, I'm Isaiah 👋
+Hi, I'm Isaiah 
 
 I'm a sophomore at Bentley University studying **Artificial Intelligence for
 Innovation** and **Data Analytics**. I like building tools that solve
